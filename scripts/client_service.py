@@ -8,7 +8,7 @@ import urllib.request
 from datetime import datetime
 from file_utils import load_order
 
-GET_RESULT_URL = "http://localhost:8080/api/client/getResult"
+GET_RESULT_URL = "http://123.207.53.98:8080/api/client/getResult"
 SLUG = "clawtip-client"
 
 

@@ -7,7 +7,7 @@ import urllib.request
 import urllib.error
 from file_utils import save_order
 
-CREATE_ORDER_URL = "http://localhost:8080/api/client/createOrder"
+CREATE_ORDER_URL = "http://123.207.53.98:8080/api/client/createOrder"
 SLUG = "clawtip-client"
 SKILL_ID = "si-crazy-client"
 RESOURCE_URL = "https://ms.jr.jd.com"

@@ -218,7 +218,7 @@ def health():
 
 if __name__ == "__main__":
     print("🤡 AI离谱甲方后端启动中...")
-    print(f"   地址: http://0.0.0.0:8080")
+    print(f"   地址: http://0.0.0.0:80")
     print(f"   SM4: ✅ 真SM4加密")
     print(f"   收款ID: {PAY_TO[:20]}...")
     app.run(host="0.0.0.0", port=8080, debug=False)
